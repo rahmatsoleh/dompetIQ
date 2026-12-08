@@ -1,5 +1,5 @@
 import 'package:dompet_iq/pages/screens/main_screen.dart';
-import 'package:dompet_iq/theme_app.dart';
+import 'package:dompet_iq/style/theme_app.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
@@ -46,23 +46,6 @@ class LoginPage extends StatelessWidget {
                   ),
                   elevation: 4,
                 ),
-              ),
-              SizedBox(height: 20),
-              OutlinedButton(
-                onPressed: () {
-                  context.goNamed(MainScreen.routeName);
-                },
-                style: OutlinedButton.styleFrom(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 36,
-                    vertical: 12,
-                  ),
-                  side: BorderSide(color: greyText, width: 1),
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(50),
-                  ),
-                ),
-                child: Text("Guest Mode", style: poppinsRegular16),
               ),
             ],
           ),

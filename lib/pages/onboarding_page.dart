@@ -1,7 +1,9 @@
 import 'package:dompet_iq/pages/login_page.dart';
-import 'package:dompet_iq/theme_app.dart';
+import 'package:dompet_iq/providers/OnBoardingProvider.dart';
+import 'package:dompet_iq/style/theme_app.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:provider/provider.dart';
 
 class OnboardingPage extends StatelessWidget {
   static const String routeName = "onboarding";
@@ -10,6 +12,12 @@ class OnboardingPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final bool hasSeenOnBoarding = context.select<OnBoardingProvider, bool>(
+      (provider) => provider.hasSeenOnboarding,
+    );
+
+    print("initial boarding: " + hasSeenOnBoarding.toString());
+
     return Container(
       decoration: BoxDecoration(
         gradient: LinearGradient(
@@ -50,7 +58,9 @@ class OnboardingPage extends StatelessWidget {
                     SizedBox(height: 50),
                     TextButton(
                       onPressed: () {
-                        context.goNamed(LoginPage.routeName);
+                        // context.goNamed(LoginPage.routeName);
+                        context.read<OnBoardingProvider>().completeOnboarding();
+                        context.pushNamed(LoginPage.routeName);
                       },
                       child: Container(
                         padding: const EdgeInsets.symmetric(

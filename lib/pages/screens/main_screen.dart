@@ -3,7 +3,7 @@ import 'package:dompet_iq/pages/screens/history_page.dart';
 import 'package:dompet_iq/pages/screens/home_page.dart';
 import 'package:dompet_iq/pages/screens/settings_page.dart';
 import 'package:dompet_iq/pages/screens/transaction_page.dart';
-import 'package:dompet_iq/theme_app.dart';
+import 'package:dompet_iq/style/theme_app.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 

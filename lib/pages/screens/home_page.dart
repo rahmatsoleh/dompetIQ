@@ -1,5 +1,5 @@
 import 'package:dompet_iq/component/spedometer_gauge.dart';
-import 'package:dompet_iq/theme_app.dart';
+import 'package:dompet_iq/style/theme_app.dart';
 import 'package:flutter/material.dart';
 import 'dart:math' as math;
 

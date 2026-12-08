@@ -4,7 +4,7 @@ import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:percent_indicator/linear_percent_indicator.dart';
-import '../theme_app.dart';
+import '../style/theme_app.dart';
 
 class DonutChart extends StatelessWidget {
   DonutChart({super.key});

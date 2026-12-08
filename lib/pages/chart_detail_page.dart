@@ -1,6 +1,6 @@
 import 'package:dompet_iq/component/linear_chart.dart';
 import 'package:dompet_iq/model/transaction_model.dart';
-import 'package:dompet_iq/theme_app.dart';
+import 'package:dompet_iq/style/theme_app.dart';
 // import 'package:dompet_iq/utils/group_data.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';

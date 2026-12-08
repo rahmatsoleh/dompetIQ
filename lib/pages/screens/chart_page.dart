@@ -1,5 +1,5 @@
 import 'package:dompet_iq/component/donut_chart.dart';
-import 'package:dompet_iq/theme_app.dart';
+import 'package:dompet_iq/style/theme_app.dart';
 import 'package:flutter/material.dart';
 
 class ChartPage extends StatefulWidget {
