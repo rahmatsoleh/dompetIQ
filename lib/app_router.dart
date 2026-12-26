@@ -29,7 +29,7 @@ final GoRouter appRouter = GoRouter(
     GoRoute(
       path: "/login",
       name: LoginPage.routeName,
-      builder: (context, state) => const LoginPage(),
+      builder: (context, state) => LoginPage(),
     ),
     GoRoute(
       path: "/main",

@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "102962123894",
+    "project_id": "dompetiq-56e03",
+    "storage_bucket": "dompetiq-56e03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102962123894:android:ce2473bddcfa4b87b43b57",
+        "android_client_info": {
+          "package_name": "com.example.dompet_iq"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "102962123894-nf4gtgng2mbnj2hh51ih3eqsu88ia2tv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dompet_iq",
+            "certificate_hash": "06060edad5b9de4479b83bb7d870ea86124cef82"
+          }
+        },
+        {
+          "client_id": "102962123894-49i7kkrv5ou57fpj43bd10i8tjqmpeg0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLcYdcS8zXSHnpsINid_sfapdT_EKG46g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "102962123894-49i7kkrv5ou57fpj43bd10i8tjqmpeg0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "102962123894-blsbhfip559a6efl8gtdlpt2fo8uk2nl.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dompetIq"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

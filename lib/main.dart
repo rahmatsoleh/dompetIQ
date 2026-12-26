@@ -1,7 +1,9 @@
 import 'package:dompet_iq/app_router.dart';
 import 'package:dompet_iq/data/services/LocalPrefsService.dart';
+import 'package:dompet_iq/firebase_options.dart';
 import 'package:dompet_iq/providers/OnBoardingProvider.dart';
 import 'package:dompet_iq/style/theme_app.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
@@ -12,6 +14,8 @@ Future<void> main() async {
   SystemChrome.setSystemUIOverlayStyle(
     SystemUiOverlayStyle(statusBarColor: petalFrost),
   );
+
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
 
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   final LocalPrefsService localPrefsService = LocalPrefsService(prefs);

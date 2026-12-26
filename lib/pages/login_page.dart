@@ -1,11 +1,14 @@
 import 'package:dompet_iq/pages/screens/main_screen.dart';
+import 'package:dompet_iq/services/google_auth_service.dart';
 import 'package:dompet_iq/style/theme_app.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 class LoginPage extends StatelessWidget {
   static const String routeName = "login";
-  const LoginPage({super.key});
+  LoginPage({super.key});
+
+  final GoogleAuthService _authService = GoogleAuthService();
 
   @override
   Widget build(BuildContext context) {
@@ -25,7 +28,21 @@ class LoginPage extends StatelessWidget {
               ),
               SizedBox(height: 32),
               ElevatedButton.icon(
-                onPressed: () {},
+                onPressed: () async {
+                  try {
+                    final user = await _authService.signInWithGoogle();
+
+                    if (user != null && context.mounted) {
+                      context.pushReplacement(MainScreen.routeName);
+                    }
+                  } catch (e) {
+                    if (context.mounted) {
+                      ScaffoldMessenger.of(context).showSnackBar(
+                        SnackBar(content: Text("Login gagal: $e")),
+                      );
+                    }
+                  }
+                },
                 icon: Image.asset(
                   "assets/images/google.png",
                   width: 24,
